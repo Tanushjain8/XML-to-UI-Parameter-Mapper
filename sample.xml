@@ -1,0 +1,10 @@
+<device>
+  <group name="Process Data">
+    <parameter name="Temperature" value="50" unit="C" min="0" max="100" />
+    <parameter name="Pressure" value="10" unit="bar" min="0" max="50" />
+  </group>
+  <group name="Configuration">
+    <parameter name="Device Name" value="Sensor_X12" />
+    <parameter name="Status" value="Online" />
+  </group>
+</device>

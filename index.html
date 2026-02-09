@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML to UI Parameter Mapper</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>XML Parameter Mapper</h1>
+            <p class="subtitle">Industrial Device Configuration Tool</p>
+        </header>
+
+        <main>
+            <section class="upload-section" id="drop-zone">
+                <div class="upload-card">
+                    <div class="upload-icon">📁</div>
+                    <h3>Upload XML Configuration</h3>
+                    <p>Drag and drop your XML file here or click to browse</p>
+                    <input type="file" id="file-input" accept=".xml" hidden>
+                    <button class="btn-primary" onclick="document.getElementById('file-input').click()">Browse Files</button>
+                    <div id="upload-status" class="status-message"></div>
+                </div>
+            </section>
+
+            <section class="editor-section hidden" id="editor-container">
+                <div class="editor-header">
+                    <h2>Device Parameters</h2>
+                    <div class="action-buttons">
+                        <button id="reset-btn" class="btn-secondary">Reset</button>
+                        <button id="download-btn" class="btn-success">Download XML</button>
+                    </div>
+                </div>
+                <div id="parameter-form" class="parameter-grid">
+                    <!-- Dynamic content will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 XML to UI Parameter Mapper • Industrial Automation Series</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
